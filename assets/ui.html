@@ -1,0 +1,27 @@
+<!-- 阅读进度条 -->
+<div class="read-progress" id="readProgress"></div>
+
+<!-- 大纲切换按钮 -->
+<button class="toc-toggle" id="tocToggle" title="切换大纲 (Ctrl+B)">
+  <span id="toggleIcon">☰</span>
+</button>
+
+<!-- 主题切换 -->
+<div class="theme-switcher" id="themeSwitcher">
+  <button class="theme-btn theme-btn-light active" data-theme="light" title="浅色"></button>
+  <button class="theme-btn theme-btn-dark" data-theme="dark" title="深色"></button>
+  <button class="theme-btn theme-btn-sepia" data-theme="sepia" title="护眼"></button>
+</div>
+
+<!-- 大纲侧边栏 -->
+<nav class="toc-sidebar collapsed" id="tocSidebar">
+  <div class="toc-header">
+    <div class="toc-title">📋 目录大纲</div>
+    <div class="toc-actions">
+      <button class="toc-action-btn" id="tocExpandAll" title="全部展开">展开</button>
+      <button class="toc-action-btn" id="tocCollapseAll" title="全部折叠">折叠</button>
+    </div>
+  </div>
+  <ul class="toc-tree" id="tocTree">
+  </ul>
+</nav>

@@ -1,0 +1,28 @@
+# Typora HTML Enhancer 📝
+
+> 一键为 Typora / Markdown 导出的 HTML 注入现代化 UI 增强能力
+
+## 功能特性
+
+本 skill 自动为静态 HTML 文件（尤其是 Typora 导出）注入：
+
+1. **动态侧边栏目录 (Sidebar TOC)** — 解析 h1-h6 标题，构建可折叠的侧边导航树
+2. **多主题切换** — 浮动按钮切换 Light / Dark / Sepia（护眼）三套主题
+3. **阅读进度条** — 顶部滚动进度条实时反馈阅读位置
+4. **移动端响应式** — 针对 768px 以下屏幕优化间距与布局
+
+## 使用场景
+
+- 用户想美化、格式化、增强 Typora 或 Markdown 的 HTML 导出
+- 需要为静态讲义添加目录导航和主题切换
+- 想让 Typora 导出文件适配手机阅读
+
+## 使用方法
+
+将 Typora 导出的 HTML 文件交给本 skill 处理，它会自动注入上述增强功能并输出增强后的单文件 HTML。
+
+完整指令见 [`SKILL.md`](./SKILL.md)。
+
+## License
+
+[MIT](./LICENSE)
