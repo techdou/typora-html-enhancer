@@ -1,4 +1,35 @@
-# Typora HTML Enhancer 📝
+# Typora HTML Enhancer 📝 | Typora HTML 增强器
+
+[English](#english) | [中文](#中文)
+
+---
+
+<a id="english"></a>
+## English
+
+An Agent Skill that injects **modern UI enhancements** into static HTML files exported from Typora or Markdown — with one click.
+
+### Features
+
+1. **Dynamic Sidebar TOC** — parses h1–h6 headings into a collapsible side navigation tree
+2. **Multi-theme switching** — Light / Dark / Sepia (eye-care) themes via floating button
+3. **Reading progress bar** — top progress bar reflecting scroll position
+4. **Mobile responsive** — optimized spacing and layout for screens under 768px
+
+### When to use
+
+- Beautify or enhance Typora / Markdown HTML exports
+- Add TOC navigation and theme switching to static lecture notes
+- Make Typora exports mobile-friendly
+
+### Usage
+
+Hand a Typora-exported HTML file to this skill; it auto-injects the enhancements above and outputs a single enhanced HTML file. Full instructions in [`SKILL.md`](./SKILL.md).
+
+---
+
+<a id="中文"></a>
+## 中文
 
 > 一键为 Typora / Markdown 导出的 HTML 注入现代化 UI 增强能力
 
