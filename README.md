@@ -2,71 +2,39 @@
 
 <!-- techdou-show:begin -->
 
-![Typora HTML Enhancer — 让导出的长文更容易读和找](.github/readme/techdou-show.webp)
+[English](README.en.md)
 
-为 Typora 或 Markdown 导出的 HTML 加上可折叠目录、主题切换和阅读进度条，并调整手机端布局。
-
-**可以这样问**
-
-> 给这份 Typora 导出的讲义加上侧边目录、深色主题和阅读进度条，方便在手机上看。
+![Typora HTML Enhancer 项目配图](.github/readme/techdou-show.webp)
 
 <!-- techdou-show:end -->
 
-
-[English](#english) | [中文](#中文)
-
----
-
-<a id="english"></a>
-## English
-
-An Agent Skill that injects **modern UI enhancements** into static HTML files exported from Typora or Markdown — with one click.
-
-### Features
-
-1. **Dynamic Sidebar TOC** — parses h1–h6 headings into a collapsible side navigation tree
-2. **Multi-theme switching** — Light / Dark / Sepia (eye-care) themes via floating button
-3. **Reading progress bar** — top progress bar reflecting scroll position
-4. **Mobile responsive** — optimized spacing and layout for screens under 768px
-
-### When to use
-
-- Beautify or enhance Typora / Markdown HTML exports
-- Add TOC navigation and theme switching to static lecture notes
-- Make Typora exports mobile-friendly
-
-### Usage
-
-Hand a Typora-exported HTML file to this skill; it auto-injects the enhancements above and outputs a single enhanced HTML file. Full instructions in [`SKILL.md`](./SKILL.md).
-
----
+给 Typora 或 Markdown 导出的静态 HTML 加上侧边目录、主题切换和阅读进度条，方便在桌面和手机上阅读长文。
 
 <a id="中文"></a>
-## 中文
-
-> 一键为 Typora / Markdown 导出的 HTML 注入现代化 UI 增强能力
 
 ## 功能特性
 
-本 skill 自动为静态 HTML 文件（尤其是 Typora 导出）注入：
-
-1. **动态侧边栏目录 (Sidebar TOC)** — 解析 h1-h6 标题，构建可折叠的侧边导航树
-2. **多主题切换** — 浮动按钮切换 Light / Dark / Sepia（护眼）三套主题
-3. **阅读进度条** — 顶部滚动进度条实时反馈阅读位置
-4. **移动端响应式** — 针对 768px 以下屏幕优化间距与布局
+- 从页面已有的 `h1` 至 `h6` 标题生成可折叠侧边目录。
+- 用浮动控件切换浅色、深色和 Sepia 柔和主题。
+- 顶部进度条随页面滚动更新。
+- 为 768 px 以下的屏幕调整间距与布局。
 
 ## 使用场景
 
-- 用户想美化、格式化、增强 Typora 或 Markdown 的 HTML 导出
-- 需要为静态讲义添加目录导航和主题切换
-- 想让 Typora 导出文件适配手机阅读
+适合为静态讲义、教程和长篇 Markdown 导出补充导航。输入为已导出的 HTML 文件。原文引用的外部图片等资源仍按其原来的路径加载。
 
 ## 使用方法
 
-将 Typora 导出的 HTML 文件交给本 skill 处理，它会自动注入上述增强功能并输出增强后的单文件 HTML。
+需要 Node.js。把导出的 HTML 路径交给已加载 [SKILL.md](SKILL.md) 的 Agent，也可直接运行脚本。用实际绝对路径替换示例中的安装目录和目标文件。保留原始导出时，请先把它复制到新的目标路径。
 
-完整指令见 [`SKILL.md`](./SKILL.md)。
+```bash
+node <path-to-skill-directory>/scripts/enhance_html.js <absolute-path-to-target.html>
+```
 
-## License
+脚本会**就地修改目标 HTML**。看到 `Successfully enhanced` 后，在浏览器中打开目标文件，检查目录、主题和进度条。
 
-[MIT](./LICENSE)
+[增强脚本](scripts/enhance_html.js)从同一技能目录读取 [CSS](assets/styles.css)、[JavaScript](assets/script.js) 和 [HTML 片段](assets/ui.html) 并注入页面。Agent 只需传入路径，脚本直接读取文件内容。
+
+## 许可
+
+[MIT](LICENSE)。
