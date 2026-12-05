@@ -1,5 +1,18 @@
 # Typora HTML Enhancer 📝 | Typora HTML 增强器
 
+<!-- techdou-show:begin -->
+
+![Typora HTML Enhancer — 让导出的长文更容易读和找](.github/readme/techdou-show.webp)
+
+为 Typora 或 Markdown 导出的 HTML 加上可折叠目录、主题切换和阅读进度条，并调整手机端布局。
+
+**可以这样问**
+
+> 给这份 Typora 导出的讲义加上侧边目录、深色主题和阅读进度条，方便在手机上看。
+
+<!-- techdou-show:end -->
+
+
 [English](#english) | [中文](#中文)
 
 ---
